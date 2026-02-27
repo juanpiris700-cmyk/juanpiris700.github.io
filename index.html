@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Conversor USD a ARS</title>
+<style>
+body { font-family: Arial; text-align: center; margin-top: 100px; }
+input, button { padding: 10px; font-size: 16px; }
+</style>
+</head>
+<body>
+
+<h2>Conversor USD a ARS</h2>
+
+<input type="number" id="amount" placeholder="Cantidad en USD">
+<button onclick="convert()">Convertir</button>
+
+<p id="resultado"></p>
+
+<script>
+function convert() {
+  let usd = document.getElementById("amount").value;
+  let rate = 1100;
+  let ars = usd * rate;
+  document.getElementById("resultado").innerText =
+  "≈ " + ars.toLocaleString() + " ARS";
+}
+</script>
+
+</body>
+</html>
